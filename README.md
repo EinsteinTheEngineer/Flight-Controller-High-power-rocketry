@@ -23,6 +23,9 @@ Wired the SD card:
 Finalized Schematic:
 <img width="1232" height="942" alt="Screenshot 2026-10-10 120510" src="https://github.com/user-attachments/assets/85a80a59-e5ce-4a2e-bed0-7fd00e29d2dd" />
 
+Finalized part 2 Schematic:
+<img width="1404" height="1000" alt="image" src="https://github.com/user-attachments/assets/27977ece-f1d3-4bb8-93ed-2341d1d80ea8" />
+
 After fighting the ERC test
 <img width="990" height="586" alt="Screenshot 2026-10-10 120623" src="https://github.com/user-attachments/assets/f3c56324-35c0-4427-9de7-4919a5a14e33" />
 
