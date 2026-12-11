@@ -29,7 +29,7 @@ Finalized part 2 Schematic:
 After fighting the ERC test
 <img width="990" height="586" alt="Screenshot 2026-10-10 120623" src="https://github.com/user-attachments/assets/f3c56324-35c0-4427-9de7-4919a5a14e33" />
 
-Then routed the board:
+The half-way routed the board:
 <img width="642" height="794" alt="image" src="https://github.com/user-attachments/assets/698d5d84-3743-4524-b8bb-48a38e813914" />
 
 The 3d View
