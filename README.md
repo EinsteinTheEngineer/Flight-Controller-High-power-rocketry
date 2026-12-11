@@ -30,7 +30,8 @@ After fighting the ERC test
 <img width="990" height="586" alt="Screenshot 2026-10-10 120623" src="https://github.com/user-attachments/assets/f3c56324-35c0-4427-9de7-4919a5a14e33" />
 
 Then routed the board:
-<img width="522" height="568" alt="Screenshot 2026-10-10 120944" src="https://github.com/user-attachments/assets/73e01116-fdee-4277-9529-5b1d563f19c8" />
+<img width="642" height="794" alt="image" src="https://github.com/user-attachments/assets/698d5d84-3743-4524-b8bb-48a38e813914" />
 
 The 3d View
-<img width="1148" height="1022" alt="image" src="https://github.com/user-attachments/assets/e8037be4-17c5-4d21-a429-5a5c477eb6ba" />
+<img width="910" height="908" alt="image" src="https://github.com/user-attachments/assets/2e961a2f-e44c-40fb-8191-75bcca0c37ad" />
+
