@@ -29,9 +29,15 @@ Finalized part 2 Schematic:
 After fighting the ERC test
 <img width="990" height="586" alt="Screenshot 2026-10-10 120623" src="https://github.com/user-attachments/assets/f3c56324-35c0-4427-9de7-4919a5a14e33" />
 
-The half-way routed the board:
-<img width="642" height="794" alt="image" src="https://github.com/user-attachments/assets/698d5d84-3743-4524-b8bb-48a38e813914" />
+Final Schematic:
+<img width="1422" height="1028" alt="Screenshot 2026-12-18 162507" src="https://github.com/user-attachments/assets/0da207ac-ce90-47dc-8a63-a9c3403ffe1f" />
+
+The routed the board:
+<img width="1426" height="996" alt="Screenshot 2026-12-18 160620" src="https://github.com/user-attachments/assets/36a5a002-0278-4519-97d8-b8ce8a4ad504" />
+
+DRC:
+<img width="1016" height="550" alt="Screenshot 2026-12-18 161936" src="https://github.com/user-attachments/assets/2027d3fb-a65d-42ac-820b-466f40dbddec" />
 
 The 3d View
-<img width="910" height="908" alt="image" src="https://github.com/user-attachments/assets/2e961a2f-e44c-40fb-8191-75bcca0c37ad" />
+<img width="870" height="652" alt="Screenshot 2026-12-17 184001" src="https://github.com/user-attachments/assets/179f2073-fb6f-40a4-a765-23279df2aaf3" />
 
